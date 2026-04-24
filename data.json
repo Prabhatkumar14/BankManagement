@@ -1,0 +1,176 @@
+[
+    {
+        "name": "ankit",
+        "age": 25,
+        "email": "ankgjg@gmail.com",
+        "pin": 2456,
+        "accountNo.": "51&NVc8",
+        "balance": 100,
+        "transactions": [
+            {
+                "date": "2026-04-16 01:59:24",
+                "type": "Transfer In",
+                "amount": 100.0,
+                "balance": 100.0,
+                "details": "From AC: w51@h8G"
+            }
+        ]
+    },
+    {
+        "name": "Prabhat kumar ",
+        "age": 25,
+        "email": "ankitsingh03737@gmail.com",
+        "pin": 2565,
+        "accountNo.": "w51@h8G",
+        "balance": 9900,
+        "transactions": [
+            {
+                "date": "2026-04-16 01:57:57",
+                "type": "Deposit",
+                "amount": 1000,
+                "balance": 1000,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 01:58:41",
+                "type": "Withdrawal",
+                "amount": 156,
+                "balance": 844,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 01:59:24",
+                "type": "Transfer Out",
+                "amount": 100.0,
+                "balance": 744.0,
+                "details": "To AC: 51&NVc8"
+            },
+            {
+                "date": "2026-04-16 02:03:19",
+                "type": "Deposit",
+                "amount": 1500,
+                "balance": 2244,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 02:03:34",
+                "type": "Withdrawal",
+                "amount": 111,
+                "balance": 2133,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:03:37",
+                "type": "Withdrawal",
+                "amount": 111,
+                "balance": 2022,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:03:41",
+                "type": "Withdrawal",
+                "amount": 111,
+                "balance": 1911,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:03:44",
+                "type": "Withdrawal",
+                "amount": 111,
+                "balance": 1800,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:07:15",
+                "type": "Deposit",
+                "amount": 100,
+                "balance": 1900,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 02:07:18",
+                "type": "Deposit",
+                "amount": 100,
+                "balance": 2000,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 02:07:42",
+                "type": "Withdrawal",
+                "amount": 122,
+                "balance": 1878,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:07:48",
+                "type": "Withdrawal",
+                "amount": 122,
+                "balance": 1756,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:08:01",
+                "type": "Withdrawal",
+                "amount": 122,
+                "balance": 1634,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:08:04",
+                "type": "Withdrawal",
+                "amount": 122,
+                "balance": 1512,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-16 02:12:23",
+                "type": "Deposit",
+                "amount": 8,
+                "balance": 1520,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 02:12:46",
+                "type": "Deposit",
+                "amount": 8,
+                "balance": 1528,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 02:15:28",
+                "type": "Deposit",
+                "amount": 15,
+                "balance": 1543,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-16 02:15:45",
+                "type": "Withdrawal",
+                "amount": 1540,
+                "balance": 3,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-24 13:42:49",
+                "type": "Deposit",
+                "amount": 10000,
+                "balance": 10003,
+                "details": "Self Deposit"
+            },
+            {
+                "date": "2026-04-24 13:43:07",
+                "type": "Withdrawal",
+                "amount": 15,
+                "balance": 9988,
+                "details": "Self Withdrawal"
+            },
+            {
+                "date": "2026-04-24 13:43:30",
+                "type": "Withdrawal",
+                "amount": 88,
+                "balance": 9900,
+                "details": "Self Withdrawal"
+            }
+        ]
+    }
+]
